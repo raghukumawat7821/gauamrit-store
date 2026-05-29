@@ -1,0 +1,6 @@
+{
+  "name": "GauAmrit",
+  "description": "Pure A2 Bilona Ghee with handcrafted tradition",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
